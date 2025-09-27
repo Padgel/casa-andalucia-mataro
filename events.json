@@ -1,0 +1,77 @@
+{
+  // TODO: Añade o elimina eventos según el calendario oficial de la Casa de Andalucía en Mataró
+  "events": [
+    {
+      // TODO: Actualiza el identificador si cambias el nombre del evento
+      "id": "velada-flamenca-primavera",
+      // TODO: Ajusta el título definitivo del evento
+      "title": "Velada Flamenca de Primavera",
+      // TODO: Reescribe la descripción con los detalles finales
+      "description": "Una noche de flamenco tradicional con artistas invitados, tapas y ambiente andaluz.",
+      // TODO: Comprueba la fecha y mantenla en formato ISO (YYYY-MM-DD)
+      "date": "2025-04-25",
+      // TODO: Ajusta la hora de inicio en formato 24h HH:MM
+      "time": "20:00",
+      // TODO: Confirma la localización exacta del evento
+      "location": "Sede social, Mataró (Barcelona)",
+      // TODO: Sustituye por la URL o ruta de la imagen oficial del evento
+      "image": "img/placeholder.jpg",
+      // TODO: Cambia el texto alternativo describiendo la imagen real
+      "imageAlt": "Bailaora flamenca sobre escenario iluminado",
+      // TODO: Ajusta el texto del botón de reserva o información
+      "ctaLabel": "Reservar invitación",
+      // TODO: Sustituye por el enlace real a la reserva o evento en redes
+      "ctaUrl": "#",
+      // TODO: Define el tipo de evento (ej. Taller, Concierto, Verbena)
+      "eventType": "Concierto"
+    },
+    {
+      // TODO: Actualiza el identificador si cambias el nombre del evento
+      "id": "feria-de-abril-mataro",
+      // TODO: Ajusta el título al evento real
+      "title": "Feria de Abril en Mataró",
+      // TODO: Completa la descripción con actividades confirmadas
+      "description": "Caseta con música en directo, sevillanas, gastronomía y actividades para toda la familia.",
+      // TODO: Comprueba la fecha del evento
+      "date": "2025-05-18",
+      // TODO: Ajusta la hora de apertura
+      "time": "12:00",
+      // TODO: Confirma la localización precisa del recinto
+      "location": "Parc Central, Mataró",
+      // TODO: Sustituye por la imagen promocional oficial
+      "image": "img/placeholder.jpg",
+      // TODO: Cambia el alt por la descripción real de la imagen
+      "imageAlt": "Farolillos y decoraciones de la Feria de Abril",
+      // TODO: Ajusta el texto del CTA (ej. Comprar entradas)
+      "ctaLabel": "Más información",
+      // TODO: Sustituye el enlace por la página oficial del evento
+      "ctaUrl": "#",
+      // TODO: Define el tipo de evento adecuado
+      "eventType": "Fiesta popular"
+    },
+    {
+      // TODO: Actualiza el identificador si cambia el nombre del evento
+      "id": "cruces-de-mayo-2024",
+      // TODO: Ajusta el título si se reutiliza el evento
+      "title": "Cruces de Mayo 2024",
+      // TODO: Rescribe con el resumen final del evento pasado
+      "description": "Decoración floral, coro rociero y degustación de platos tradicionales.",
+      // TODO: Mantén la fecha en formato ISO para el archivo histórico
+      "date": "2024-05-05",
+      // TODO: Indica la hora en que comenzó el evento (si aplica)
+      "time": "18:00",
+      // TODO: Confirma la localización exacta presentada en el evento
+      "location": "Sede social, Mataró (Barcelona)",
+      // TODO: Sustituye por una galería o foto del evento real
+      "image": "img/placeholder.jpg",
+      // TODO: Describe la imagen usada para accesibilidad
+      "imageAlt": "Cruces florales decorando un patio andaluz",
+      // TODO: Indica una acción relevante si quieres enlazar a crónica o álbum
+      "ctaLabel": "Ver crónica",
+      // TODO: Cambia por el enlace a la crónica o galería si existe
+      "ctaUrl": "#",
+      // TODO: Describe el tipo de evento para clasificación
+      "eventType": "Tradición"
+    }
+  ]
+}

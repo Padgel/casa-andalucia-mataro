@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Casa de Andalucía en Mataró</title>
+  <meta name="description" content="Agenda de eventos, cultura y actividades de la Casa de Andalucía en Mataró." />
+  <!-- TODO: Actualiza la URL canónica una vez que el dominio esté definido -->
+  <link rel="canonical" href="https://www.casandaluciamataro.org" />
+  <meta name="theme-color" content="#065f46" />
+  <meta name="keywords" content="Casa de Andalucía, Mataró, cultura, eventos, flamenco" />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="apple-touch-icon" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:title" content="Casa de Andalucía en Mataró" />
+  <meta property="og:description" content="Agenda de eventos, cultura y actividades de la Casa de Andalucía en Mataró." />
+  <!-- TODO: Reemplaza la imagen og por una imagen optimizada 1200x630 -->
+  <meta property="og:image" content="img/og.jpg" />
+  <!-- TODO: Actualiza cuando se confirme el dominio final -->
+  <meta property="og:url" content="https://www.casandaluciamataro.org" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Casa de Andalucía en Mataró" />
+  <meta name="twitter:description" content="Agenda de eventos, cultura y actividades de la Casa de Andalucía en Mataró." />
+  <meta name="twitter:image" content="img/og.jpg" />
+
+  <!-- TODO: Sustituye los datos de contacto reales en este JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Casa de Andalucía en Mataró",
+    "url": "https://www.casandaluciamataro.org",
+    "logo": "https://www.casandaluciamataro.org/img/og.jpg",
+    "sameAs": [
+      "https://www.facebook.com/TODO-casa-andalucia",
+      "https://www.instagram.com/TODO-casa-andalucia"
+    ],
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+34 000 000 000",
+        "contactType": "customer service",
+        "areaServed": "ES",
+        "availableLanguage": ["es", "ca"]
+      }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sede social, Mataró (Barcelona)",
+      "addressLocality": "Mataró",
+      "addressRegion": "Cataluña",
+      "postalCode": "00000",
+      "addressCountry": "ES"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header" id="inicio">
+    <nav class="site-nav" aria-label="Navegación principal">
+      <div class="nav-brand">
+        <a href="#inicio" class="brand-link">Casa de Andalucía en Mataró</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#proximos-eventos">Próximos eventos</a></li>
+        <li><a href="#calendario">Calendario</a></li>
+        <li><a href="#eventos-previos">Eventos previos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Casa de Andalucía en Mataró</h1>
+        <p class="hero-lead">
+          Agenda de eventos, cultura y actividades de la Casa de Andalucía en Mataró. Descubre conciertos, baile, gastronomía y más.
+        </p>
+        <!-- TODO: Actualiza el enlace del CTA principal con la página o formulario que corresponda -->
+        <a class="btn btn-primary" href="#proximos-eventos">Próximos eventos</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <!-- TODO: Reemplaza la imagen hero por una fotografía representativa -->
+        <img src="img/placeholder.jpg" alt="Escenario iluminado listo para un espectáculo flamenco" loading="lazy" />
+      </div>
+    </section>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="section" id="proximos-eventos" aria-labelledby="proximos-eventos-heading">
+      <div class="section-header">
+        <h2 id="proximos-eventos-heading">Próximos eventos</h2>
+        <p>Consulta las actividades y celebraciones que están por llegar.</p>
+      </div>
+      <div class="events-grid" id="upcoming-events" role="list" aria-live="polite"></div>
+    </section>
+
+    <section class="section section--calendar" id="calendario" aria-labelledby="calendario-heading">
+      <div class="section-header">
+        <h2 id="calendario-heading">Calendario</h2>
+        <p>Sincroniza tu calendario con nosotros para no perderte nada.</p>
+      </div>
+      <div class="calendar-embed">
+        <!-- TODO: Reemplaza el atributo src con el enlace público del Google Calendar (añade ctz=Europe/Madrid) -->
+        <!-- Ejemplo: <iframe src="https://calendar.google.com/calendar/embed?src=tuID%40group.calendar.google.com&ctz=Europe/Madrid" title="Calendario de eventos" loading="lazy"></iframe> -->
+        <p class="calendar-placeholder">Pronto añadiremos el calendario integrado. Mientras tanto, revisa los próximos eventos en la sección superior.</p>
+      </div>
+    </section>
+
+    <section class="section" id="eventos-previos" aria-labelledby="eventos-previos-heading">
+      <div class="section-header">
+        <h2 id="eventos-previos-heading">Eventos previos</h2>
+        <p>Recuerdos de nuestras celebraciones anteriores.</p>
+      </div>
+      <div class="gallery" id="past-events-gallery" aria-live="polite"></div>
+    </section>
+
+    <section class="section section--contact" id="contacto" aria-labelledby="contacto-heading">
+      <div class="section-header">
+        <h2 id="contacto-heading">Contacto</h2>
+        <p>Estamos encantados de conocerte y resolver cualquier duda.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <h3>Información de contacto</h3>
+          <dl>
+            <div>
+              <dt>Teléfono</dt>
+              <dd>
+                <!-- TODO: Sustituye el teléfono por el número oficial -->
+                <a href="tel:+34000000000">+34 000 000 000</a>
+              </dd>
+            </div>
+            <div>
+              <dt>WhatsApp</dt>
+              <dd>
+                <!-- TODO: Actualiza el enlace de WhatsApp con el número real -->
+                <a href="https://wa.me/34000000000" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+              </dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd>
+                <!-- TODO: Sustituye el correo por el que gestionará las consultas -->
+                <a href="mailto:info@casandaluciamataro.org">info@casandaluciamataro.org</a>
+              </dd>
+            </div>
+            <div>
+              <dt>Dirección</dt>
+              <dd>
+                <!-- TODO: Completa la dirección exacta de la sede -->
+                Sede social, Mataró (Barcelona)
+              </dd>
+            </div>
+          </dl>
+          <!-- TODO: Añade enlaces a redes sociales oficiales si están disponibles -->
+          <ul class="social-links">
+            <li><a href="#!" aria-label="Enlace temporal a Facebook">Facebook (próximamente)</a></li>
+            <li><a href="#!" aria-label="Enlace temporal a Instagram">Instagram (próximamente)</a></li>
+          </ul>
+        </div>
+        <div class="map-wrapper">
+          <h3>Cómo llegar</h3>
+          <!-- TODO: Sustituye el src por el iframe oficial de Google Maps de la sede -->
+          <iframe
+            title="Mapa de la Casa de Andalucía en Mataró"
+            src="https://www.google.com/maps/embed?pb=TODO_REEMPLAZAR_MAPA"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+          <p class="map-note">Mapa de referencia provisional. Sustituye por el iframe oficial cuando esté disponible.</p>
+        </div>
+      </div>
+    </section>
+    <!-- TODO: Inserta secciones adicionales aquí si necesitas nuevos bloques de contenido -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; <span id="current-year"></span> Casa de Andalucía en Mataró. Todos los derechos reservados.</p>
+      <!-- TODO: Añade enlaces legales (aviso legal, política de privacidad) cuando se disponga de ellos -->
+      <nav aria-label="Enlaces legales">
+        <a href="#!">Aviso legal (pendiente)</a>
+        <a href="#!">Política de privacidad (pendiente)</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- TODO: Actualiza el número de WhatsApp real y el texto accesible si es necesario -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/34000000000"
+    target="_blank"
+    rel="noopener"
+    aria-label="Abrir chat de WhatsApp de Casa de Andalucía en Mataró"
+  >
+    <span aria-hidden="true">WhatsApp</span>
+  </a>
+
+  <noscript>
+    Para disfrutar de todas las funcionalidades (como la carga automática de eventos) activa JavaScript en tu navegador.
+  </noscript>
+</body>
+</html>
+

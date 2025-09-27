@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Sustituye con el dominio definitivo cuando esté publicado
+Sitemap: https://www.casandaluciamataro.org/sitemap.xml
